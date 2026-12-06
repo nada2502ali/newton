@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Newton</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ffc46b%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<header class="nav">
+  <button id="burger" aria-label="menu" aria-controls="menu">☰</button>
+  <a class="brand" href="#/home"><span class="atom">◉</span> Newton</a>
+  <div class="top-actions"><button id="langBtn" class="chip">AR</button>
+  <a href="#/login" id="navLogin" class="chip primary" data-i="login"></a><button id="logoutBtn" class="chip" data-i="logout" hidden></button></div>
+</header>
+<aside id="menu" class="side" aria-label="Main">
+  <a href="#/home"><i>⌂</i><span data-i="home"></span></a>
+  <div class="grp physics"><b data-i="physics"></b>
+    <a href="#/physics"><i>≡</i><span data-i="lessons"></span></a><a href="#/physics-lab"><i>◈</i><span data-i="lab"></span></a></div>
+  <div class="grp chemistry"><b data-i="chemistry"></b>
+    <a href="#/chemistry"><i>≡</i><span data-i="lessons"></span></a><a href="#/chemistry-lab"><i>◈</i><span data-i="lab"></span></a></div>
+  <div class="grp"><b data-i="practice"></b><a href="#/quiz"><i>✎</i><span data-i="quiz"></span></a><a href="#/tools"><i>∑</i><span data-i="tools"></span></a></div>
+  <div class="grp"><a href="#/dashboard" id="navDash" hidden><i>★</i><span data-i="dashboard"></span></a><a href="#/admin" id="navAdmin" hidden><i>⚙</i><span data-i="admin"></span></a></div>
+  <div class="side-foot">Newton · v2</div>
+</aside>
+<main id="view"></main>
+<div id="modal" class="modal" hidden><div class="card" id="modalBody"></div></div>
+<div id="toast"></div>
+<footer>© Newton · <span data-i="foot"></span></footer>
+<script src="/static/app.js"></script>
+<script src="/static/labs.js"></script>
+</body></html>
